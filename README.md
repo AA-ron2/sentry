@@ -93,7 +93,7 @@ Planned parts:
 - Nerf Elite 2.0 Phoenix, a flywheel foam-dart blaster
 - Two MG996R servos for pan and tilt, on a turntable bearing that carries the weight
 - A micro servo that pulls the trigger, and a MOSFET module that spins up the flywheels
-- 6 V power supply for the servos and flywheels, kept separate from the ESP32's supply
+- 5.5 V power supply (Mean Well LRS-50-5) for the servos and flywheels, kept separate from the ESP32's supply
 - Arm switch
 - 3D-printed pan-tilt mount, modelled in CadQuery (the source will be in this repo)
 
